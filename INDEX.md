@@ -107,6 +107,7 @@
 - [Предисловие](./books/designing-data-intensive-applications/chapters/Предисловие.md)
 - [Компромиссы в архитектуре систем данных](./books/designing-data-intensive-applications/chapters/ГЛАВА%201%20Компромиссы%20в%20архитектуре%20систем%20данных.md)
 - [Нефункциональные требования](./books/designing-data-intensive-applications/chapters/ГЛАВА%202%20Нефункциональные%20требования.md)
+- [Модели данных и языки запросов](./books/designing-data-intensive-applications/chapters/ГЛАВА%203%20Модели%20данных%20и%20языки%20запросов.md)
 
 ## 🎯 Дополнительные темы
 
